@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.8.2](https://github.com/formatjs/formatjs/compare/formatjs_linter_v0.8.1...formatjs_linter_v0.8.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* **eslint-plugin-formatjs:** check plurals inside select and tags in no-offset and enforce-plural-rules ([#8663](https://github.com/formatjs/formatjs/issues/8663)) ([2ddf5f6](https://github.com/formatjs/formatjs/commit/2ddf5f6e3d95fc0be0f18720358c6818d99f8335))
+* **eslint-plugin-formatjs:** check text after a tag in no-multiple-whitespaces ([#8662](https://github.com/formatjs/formatjs/issues/8662)) ([4759259](https://github.com/formatjs/formatjs/commit/4759259a7b08bb1a98c8104ecc39e07e77d45712))
+* **eslint-plugin-formatjs:** ignore plurals with an offset in prefer-pound-in-plural ([#8659](https://github.com/formatjs/formatjs/issues/8659)) ([35c8bc2](https://github.com/formatjs/formatjs/commit/35c8bc2983b2294e58495f1921c92b6acf84de06))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * formatjs_icu_messageformat_parser bumped from 2.0.1 to 2.0.3
+
 ## [0.8.1](https://github.com/formatjs/formatjs/compare/formatjs_linter_v0.8.0...formatjs_linter_v0.8.1) (2026-12-22)
 
 
